@@ -7,7 +7,9 @@ Outline이 필요한 오브젝트만 다시 렌더링하고, Vertex Shader에서
 
 ## Demo
 
-<img width="972" height="1110" alt="Image" src="https://github.com/user-attachments/assets/dba8786b-9f13-420f-b1cf-284fae05b8b5" />
+<img width="844" height="925" alt="Image" src="https://github.com/user-attachments/assets/b1d69e51-4e95-44c8-9859-ef709ad9f184" />
+
+Outline Pass 가 생긴 것을 확인 가능
 
 ---
 
