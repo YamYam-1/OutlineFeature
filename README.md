@@ -7,7 +7,7 @@ Outline이 필요한 오브젝트만 다시 렌더링하고, Vertex Shader에서
 
 ## Demo
 
-<img width="2560" height="1440" alt="Image" src="https://github.com/user-attachments/assets/2c5fca5b-5244-4b5e-84be-aba34f5b9afa" />
+<img width="972" height="1110" alt="Image" src="https://github.com/user-attachments/assets/dba8786b-9f13-420f-b1cf-284fae05b8b5" />
 
 ---
 
